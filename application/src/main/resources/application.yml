@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ddd-example
+  data:
+    mongodb:
+      uri: mongodb://milamed:milamed@localhost:27017/?authSource=admin&authMechanism=SCRAM-SHA-1
+      database: ddd-example
+server:
+  port: 8080
